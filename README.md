@@ -99,6 +99,7 @@
 | [Cursor](https://cursor.sh/) | AI-редактор |
 | [Continue](https://continue.dev/) | AI для VS Code |
 | [Ollama](https://ollama.com/) | Локальные LLM |
+| [Agent QA](https://github.com/vostride/agent-qa) | QA-агент для тестов веб- и мобильных приложений на естественном языке с постоянной памятью тестов, CLI и MCP-сервером |
 
 ## Useful Links
 
